@@ -24,6 +24,6 @@ La RC2 comprend **446 exercices répartis dans 13 chapitres**. La langue change 
 | `13-processus-environnement` | Processus et environnement | 40 | Variables d’environnement, tâches et signaux |
 | `14-recherche-texte-unix` | Recherche et traitement de texte Unix | 48 | Recherche, filtrage et transformation de texte |
 
-![Sélection d’un chapitre dans le menu Clisati](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-chapters.png)
+![Sélection d’un chapitre dans le menu Clisati](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-chapters.webp)
 
 Les nombres correspondent au corpus complet. Le niveau et les modules activés déterminent les exercices proposés dans une séance. Respecte la plateforme précisée dans chaque énoncé, notamment quand les options BSD/macOS et GNU/Linux diffèrent. Voir les [modes d’entraînement](https://github.com/benabot/clisati/wiki/Entrainement).

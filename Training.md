@@ -20,10 +20,10 @@ Short batches contain up to six exercises. In the summary, press `c` to take the
 - **Multiple choice.** Select from the options shown. In the text CLI, enter the displayed option number.
 - **Live key capture.** In **Keyboard shortcuts**, read the prompt and press the requested keys in the capture step. Capture checks what the terminal sends. The exercise describes what the key would do in the shell or editor.
 
-![A multiple-choice exercise asks about moving one screen in less](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-quiz.png)
+![A multiple-choice exercise asks about moving one screen in less](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-quiz.webp)
 
-![Clisati displays the result of live key capture](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-shortcut.png)
+![Clisati displays the result of live key capture](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-shortcut.webp)
 
-[Watch live key capture (GIF, 1.39 MB)](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-keyboard-shortcuts.gif)
+[Watch live key capture (GIF, 0.77 MB)](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-keyboard-shortcuts.gif)
 
 If a key is intercepted or sends an unsupported sequence, use the [compatibility guide](https://github.com/benabot/clisati/wiki/Compatibility-and-FAQ) or choose a text chapter. See the [CLI reference](https://github.com/benabot/clisati/wiki/CLI-reference) for session examples.

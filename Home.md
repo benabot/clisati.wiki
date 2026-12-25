@@ -2,7 +2,7 @@
 
 Use this guide to install Clisati, complete a first session and find answers about training and local progress.
 
-The instructions and screenshots cover **v1.0.0-rc.2**, the public prerelease. The stable channels are listed separately in [Installation](https://github.com/benabot/clisati/wiki/Installation). The footage and screenshots show the English interface with demonstration data.
+The instructions and screenshots cover **v1.0.0-rc.2**, the public prerelease. Stable v1.0.0 is not yet published; its planned channels are listed separately in [Installation](https://github.com/benabot/clisati/wiki/Installation). The footage and screenshots show the English interface with demonstration data.
 
 ## Find a guide
 

@@ -14,7 +14,7 @@ clisati prefs --disable fd
 
 La CLI accepte une modification par appel. L’activation d’un module rend ses exercices accessibles lorsque les autres filtres le permettent. Clisati utilise le corpus intégré même si l’outil correspondant est absent.
 
-![Écran des préférences avec la langue, le niveau et les modules CLI](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-preferences.png)
+![Écran des préférences avec la langue, le niveau et les modules CLI](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-preferences.webp)
 
 ## Consulter la progression et en garder une copie
 
@@ -22,9 +22,9 @@ La CLI accepte une modification par appel. L’activation d’un module rend ses
 
 Clisati conserve deux fichiers locaux distincts, `preferences.json` et `progress.json`, dans `$XDG_DATA_HOME/clisati` lorsque `XDG_DATA_HOME` est un chemin absolu. À défaut, il utilise `$HOME/.local/share/clisati`. Si seul l’ancien répertoire `cli-drill` existe sous cette base, Clisati l’utilise sur place. Si les deux existent, les historiques restent distincts et Clisati utilise `clisati`. Ferme Clisati et copie les fichiers du répertoire réellement utilisé si tu veux en garder une sauvegarde. Utilise un seul processus écrivain par fichier.
 
-![Écran de progression avec les acquis actifs et l’historique global](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-progress.png)
+![Écran de progression avec les acquis actifs et l’historique global](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-progress.webp)
 
-[Voir la réponse, l’explication et la progression (GIF, 3,03 Mo)](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-learning-progress-short.gif)
+[Voir la réponse, l’explication et la progression (GIF, 1,72 Mo)](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-learning-progress-short.gif)
 
 ## Réinitialiser la progression
 

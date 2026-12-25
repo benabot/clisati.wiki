@@ -8,11 +8,11 @@
 4. Read the correction and explanation, then press Enter to continue. At the end of the batch, follow the actions shown on screen. Open **My progress** from the main menu to see your results.
 5. To choose another topic, use **Browse chapters**. For live keystroke practice, use **Keyboard shortcuts** in a compatible terminal.
 
-![Clisati’s home menu with Start training selected](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-home.png)
+![Clisati’s home menu with Start training selected](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-home.webp)
 
-![Clisati shows a correction and explanation after a command answer](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-corrected-exercise.png)
+![Clisati shows a correction and explanation after a command answer](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-corrected-exercise.webp)
 
-[Watch a first session (GIF, 0.96 MB)](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-demo.gif)
+[Watch a first session (GIF, 1.79 MB)](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-demo.gif)
 
 Use `h` for menu help, Esc to go back and PgUp/PgDn to read long content. Within an exercise, follow the keys shown on screen.
 

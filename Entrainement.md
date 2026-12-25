@@ -20,10 +20,10 @@ Un lot court contient jusqu’à six exercices. Au bilan, si l’action est prop
 - **QCM.** Sélectionne une proposition parmi celles affichées. Dans la CLI textuelle, saisis le numéro indiqué.
 - **Capture réelle des touches.** Dans **Raccourcis clavier**, lis l’énoncé puis presse les touches demandées à l’étape de capture. Clisati vérifie ce que transmet le terminal. L’exercice explique l’effet de la touche dans le shell ou l’éditeur.
 
-![Un QCM demande comment avancer d’un écran dans less](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-quiz.png)
+![Un QCM demande comment avancer d’un écran dans less](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-quiz.webp)
 
-![Clisati affiche le résultat de la capture d’un raccourci](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-shortcut.png)
+![Clisati affiche le résultat de la capture d’un raccourci](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-shortcut.webp)
 
-[Voir une capture réelle (GIF, 1,39 Mo)](https://raw.githubusercontent.com/benabot/clisati/ec74ba48b5cb5bd99b607452a622bb556a6cfc38/docs/assets/demo/clisati-keyboard-shortcuts.gif)
+[Voir une capture réelle (GIF, 0,77 Mo)](https://raw.githubusercontent.com/benabot/clisati/9b5fb7cfafdea9b4cefae1eee15b5dd12de51695/docs/assets/demo/signature/clisati-keyboard-shortcuts.gif)
 
 Si une touche est interceptée ou envoie une séquence non prise en charge, consulte le [guide de compatibilité](https://github.com/benabot/clisati/wiki/Compatibilite-et-FAQ) ou choisis un chapitre textuel. La [référence CLI](https://github.com/benabot/clisati/wiki/Reference-CLI) donne des exemples de séances.

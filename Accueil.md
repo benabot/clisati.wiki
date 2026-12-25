@@ -2,7 +2,7 @@
 
 Ce guide explique comment installer Clisati, terminer une première séance et trouver des réponses sur l’entraînement et la progression locale.
 
-Les procédures et les captures correspondent à **v1.0.0-rc.2**, la préversion publique. Les canaux de la version stable figurent à part dans la page [Installation](https://github.com/benabot/clisati/wiki/Installation-FR). Les vidéos et les captures montrent l’interface anglaise avec des données de démonstration.
+Les procédures et les captures correspondent à **v1.0.0-rc.2**, la préversion publique. La stable v1.0.0 n’est pas encore publiée ; ses canaux prévus figurent à part dans la page [Installation](https://github.com/benabot/clisati/wiki/Installation-FR). Les vidéos et les captures montrent l’interface anglaise avec des données de démonstration.
 
 ## Consulter les guides
 
